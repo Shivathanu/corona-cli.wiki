@@ -59,9 +59,9 @@ allStates.map((oneState, count) => {
 66:         csvWriter.writeRecords(allStates);
 ``` 
 
-Line number 9: Installed package is imported inside the project 
-Line number 54 - 64: Data is mapped to required csv format 
-Line number 66: Write the records to csv file 
+Line number 9: Installed package is imported inside the project  
+Line number 54 - 64: Data is mapped to required csv format  
+Line number 66: Write the records to csv file  
 
 ## Submit the fix
 
