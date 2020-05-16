@@ -26,8 +26,8 @@ The csv-writer package from npm library is installed in the project. The data is
 
 The data fetched is then formatted to required format. Now the data is mapped to each column for csv generation. A path is also defined inside the project path named /output. The code changes are made in the line number visible below.
 
-```/* File: getStates.js */ 
-9: const createCsvWriter = require('csv-writer').createObjectCsvWriter;
+```
+const createCsvWriter = require('csv-writer').createObjectCsvWriter;
 const [err, response] = await to(
  axios.get(`https://corona.lmao.ninja/v2/states`)
 );
@@ -59,11 +59,10 @@ allStates.map((oneState, count) => {
 66:         csvWriter.writeRecords(allStates);
 ``` 
 
-
 Line number 9: Installed package is imported inside the project
 Line number 54 - 64: Data is mapped to required csv format
 Line number 66: Write the records to csv file
 
 ## Submit the fix
 
-A pull request was submitted on the project’s Github and can be found at https://github.com/ahmadawais/corona-cli/pull/103. We have tested the feature in multiple platforms such as macOS, Windows.
+A pull request was submitted on the project’s Github and can be found at https://github.com/ahmadawais/corona-cli/pull/103. We have tested the feature in multiple platforms such as macOS and Windows.
