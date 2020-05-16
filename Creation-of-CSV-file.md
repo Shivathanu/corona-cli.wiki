@@ -26,7 +26,7 @@ The csv-writer package from npm library is installed in the project. The data is
 
 The data fetched is then formatted to required format. Now the data is mapped to each column for csv generation. A path is also defined inside the project path named /output. The code changes are made in the line number visible below.
 
-```
+```node
 const createCsvWriter = require('csv-writer').createObjectCsvWriter;
 const [err, response] = await to(
  axios.get(`https://corona.lmao.ninja/v2/states`)
