@@ -8,7 +8,7 @@ The issue can be found at https://github.com/ahmadawais/corona-cli/issues/103. T
 
 As a user, I want to be able to extract the output data to csv format after a specific search that I performed.
 
-![Activity Diagram](./img/imgActDiag.png?raw=true "Activity Diagram")
+![Activity Diagram](relative/img/imgActDiag.png?raw=true "Activity Diagram")
 
 ## Design of the fix
 
