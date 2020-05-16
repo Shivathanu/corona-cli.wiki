@@ -1,5 +1,3 @@
-# Feature to create a csv file
-
 ## The issue (feature)
 
 The issue can be found at https://github.com/ahmadawais/corona-cli/issues/103. This is a new feature which was ideated from one of the contributors and the owner requested this change to be made as a nice to have feature. Hence we implemented this option to create a csv file with the data which is currently visualized as charts and tables.
