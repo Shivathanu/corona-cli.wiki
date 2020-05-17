@@ -1,16 +1,14 @@
 
 ## The issue
 
-The issue can be found at https://github.com/ahmadawais/corona-cli/issues/54. 
-This feature is a value add to the application, since currently there is not an option to select multiple countries from the application
+The issue can be found at https://github.com/ahmadawais/corona-cli/issues/54.  
+This feature is a value add to the application, since currently there is not an option to select multiple countries from the application.
 
 ## Requirements
 
-As a user, I want to add multiple countries to the input and be able to view the data of coronavirus affected cases for the multiple countries specified as input.
+As a user, I want to add multiple countries to the input so taht I can visualize the data of coronavirus affected cases for several countries.
 
-Expected results
-
-Input command :  
+Input command:    
 `node index.js portugal,india,ecuador`
 
 Output:  
@@ -19,53 +17,13 @@ Output:
 
 ## Design of the fix
 
-This is a feature addition to already existing country selection.It is now added along with the existing chart display feature, so when the user inputs the command to view the states in form of chart, the data is extracted to a csv file.
+This is a feature addition to already existing country selection. It is now added along with the existing chart display feature, so when the user inputs the command to view the states in form of chart, the data is extracted to a csv file.
 
-## Source code files
-A new file module name getMultipleCountries.js is placed inside /utils folder.  
 <img width="651" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159245-cc5d6800-9884-11ea-9e3d-dc091f3e89e6.png">
-
+## Source code files
+A new file module name `getMultipleCountries.js` is placed inside `/utils` folder.  
 
 ## Fix source code
-
-```node
- const axios = require('axios');
- const numberFormat = require('./numberFormat');
- const exitCountry = require('./exitCountry');
- const to = require('await-to-js').default;
- const handleError = require('cli-handle-error');
- 
- module.exports = async (spinner, table, states, countryName, options) => {
-     if (countryName && !states && !options.chart) {
-         const [err, response] = await to(
-             axios.get(`https://corona.lmao.ninja/v2/countries/${countryName}`)
-         );
-         exitCountry(err, spinner, countryName);
-      err && spinner.stopAndPersist();
-         handleError(`API is down, try again later.`, err, false);
-         const thisCountry = response.data;
-        // Format.
-         const format = numberFormat(options.json);
-        thisCountry.map(data => table.push([
-             `—`,
-             data.country,
-             format(data.cases),
-             format(data.todayCases),
-             format(data.deaths),
-             format(data.todayDeaths),
-             format(data.recovered),
-             format(data.active),
-             format(data.critical),
-             format(data.casesPerOneMillion)
-         ]));
-         spinner.stopAndPersist();
-         console.log(table.toString());
-     }
- };
-```
-
-
-
 
 Line 08 - 11: Validate if the list of countries are provided as input. Then access the api https://corona.lmao.ninja/v2/countries/{countryName} and fetch the list of countries data.
 
@@ -74,6 +32,46 @@ This block of code will be executed when the command.
 Line number 20 - 32: The country data is iterated and formatted for data display. Then each country in the list is displayed as a separate row in table view
 
 
+
+```node
+01: const axios = require('axios');
+02: const numberFormat = require('./numberFormat');
+03: const exitCountry = require('./exitCountry');
+04: const to = require('await-to-js').default;
+05: const handleError = require('cli-handle-error');
+06: 
+07: module.exports = async (spinner, table, states, countryName, options) => {
+08:     if (countryName && !states && !options.chart) {
+09:         const [err, response] = await to(
+10:             axios.get(`https://corona.lmao.ninja/v2/countries/${countryName}`)
+11:         );
+12:         exitCountry(err, spinner, countryName);
+13:         err && spinner.stopAndPersist();
+14:         handleError(`API is down, try again later.`, err, false);
+15:         const thisCountry = response.data;
+16: 
+17:         // Format.
+18:         const format = numberFormat(options.json);
+19: 
+20:         thisCountry.map(data => table.push([
+21:             `—`,
+22:             data.country,
+23:             format(data.cases),
+24:             format(data.todayCases),
+25:             format(data.deaths),
+26:             format(data.todayDeaths),
+27:             format(data.recovered),
+28:             format(data.active),
+29:             format(data.critical),
+30:             format(data.casesPerOneMillion)
+31:         ]));
+32:         spinner.stopAndPersist();
+33:         console.log(table.toString());
+34:     }
+35: };
+36: 
+
+```
 
 
 
