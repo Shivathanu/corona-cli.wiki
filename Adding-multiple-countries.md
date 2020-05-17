@@ -67,8 +67,12 @@ A new file module name getMultipleCountries.js is placed inside /utils folder.
 
 
 
+Line 08 - 11: Validate if the list of countries are provided as input. Then access the api https://corona.lmao.ninja/v2/countries/{countryName} and fetch the list of countries data.
+
+
 This block of code will be executed when the command.
-Line number 20 - 32: The country data is iterated by the 
+Line number 20 - 32: The country data is iterated and formatted for data display. Then each country in the list is displayed as a separate row in table view
+
 
 
 
