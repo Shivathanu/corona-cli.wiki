@@ -61,6 +61,10 @@ Line number 9: Installed package is imported inside the project
 Line number 54 - 64: Data is mapped to required csv format  
 Line number 66: Write the records to csv file  
 
+<img width="614" alt="imgIss1" src="https://user-images.githubusercontent.com/5834201/82157928-6967d300-987c-11ea-822c-5bd7cdad473a.png">
+
+
+
 ## Submit the fix
 
 A pull request was submitted on the project’s Github and can be found at https://github.com/ahmadawais/corona-cli/pull/103. We have tested the feature in multiple platforms such as macOS and Windows.
