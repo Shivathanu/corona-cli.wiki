@@ -14,6 +14,7 @@ The main fix is to create a csv file from the command line. It is now added alon
 
 
 <img width="770" alt="imgActDiag" src="https://user-images.githubusercontent.com/5834201/82152903-47f6ef00-985c-11ea-9479-624d96618c38.png">
+Activity Diagram of CSV Fix 
 
 ## Source code files
 
