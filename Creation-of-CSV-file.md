@@ -64,3 +64,6 @@ A pull request was submitted on the project’s GitHub and can be found at:
 https://github.com/ahmadawais/corona-cli/pull/103.  
 
 We have tested the feature in multiple platforms such as macOS and Windows.
+
+**Example of CSV file generated:**
+<img width="413" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82162116-f40afb00-9899-11ea-9e9f-207910875446.png">
