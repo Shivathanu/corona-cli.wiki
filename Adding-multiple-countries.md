@@ -11,7 +11,7 @@ As a user, I want to add multiple countries to the input and be able to view the
 Expected results
 
 Input command :
-node index.js portugal,india,ecuador
+`node index.js portugal,india,ecuador`
 
 Output:
 
