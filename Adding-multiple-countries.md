@@ -74,7 +74,7 @@ Line number 20 - 32: The country data is iterated by the
 
 
 Code modifications in repository  
-<img width="1020" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159274-ff076080-9884-11ea-81ff-2cc6df31583c.png">
+<img width="992" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159328-455cbf80-9885-11ea-9542-0110609bd0bb.png">
 
 
 <img width="663" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159295-1fcfb600-9885-11ea-9cc0-af4cb9fa42b1.png">
