@@ -1,8 +1,10 @@
-Welcome to the corona-cli wiki!
+## Welcome to the corona-cli wiki!
 
-[Issue #1](https://github.com/Shivathanu/corona-cli/wiki/Adding-multiple-countries)
+### Solved issues:  
+[Issue #1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki/Creation-of-CSV-file)
 
-[Issue #2](https://github.com/Shivathanu/corona-cli/wiki/Creation-of-CSV-file)
+[Issue #2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki/Adding-multiple-countries)
+
 
 CES - FEUP  
 
