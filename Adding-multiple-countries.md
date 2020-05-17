@@ -10,7 +10,7 @@ As a user, I want to add multiple countries to the input so taht I can visualize
 
 ## Design of the fix
 
-This is a feature addition to already existing country selection. It is now added along with the existing chart display feature, so when the user inputs the command to view the states in form of chart, the data is extracted to a csv file.
+This is a feature addition to already existing country selection. So when the user inputs the command to view a list of countries, he gets the selected countries data in the chart/table view.
 
 <img width="651" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159245-cc5d6800-9884-11ea-9e3d-dc091f3e89e6.png">
 
@@ -23,7 +23,6 @@ Line 08 - 11: Validate if the list of countries are provided as input. Then acce
 
 This block of code will be executed when the command.
 Line number 20 - 32: The country data is iterated and formatted for data display. Then each country in the list is displayed as a separate row in table view
-
 
 ```node
 01: const axios = require('axios');
@@ -76,9 +75,10 @@ A pull request was submitted on the project’s Github and can be found at:
 https://github.com/ahmadawais/corona-cli/pull/104.  
 We have tested the feature in multiple platforms such as macOS, Windows.
 
+**Example of use:  **
 Input command:    
 `node index.js portugal,india,ecuador`
 
-Output:  
+Output result:  
 <img width="641" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159234-b8b20180-9884-11ea-8c7b-699a1dd94aab.png">
 
