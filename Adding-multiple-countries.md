@@ -1,4 +1,3 @@
-
 ## The issue
 
 The issue can be found at https://github.com/ahmadawais/corona-cli/issues/54.  
@@ -10,8 +9,9 @@ As a user, I want to add multiple countries to the input so taht I can visualize
 
 ## Design of the fix
 
-This is a feature addition to already existing country selection. So when the user inputs the command to view a list of countries, he gets the selected countries data in the chart/table view.
+This is a feature addition to already existing country selection. So when the user inputs the command to view a list of countries, he gets the selected countries data in the chart/table view. 
 
+The following activity diagram describe the bifurcation that now the command will have, adding the possibility of showing one or more countries.
 <img width="651" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159245-cc5d6800-9884-11ea-9e3d-dc091f3e89e6.png">
 
 ## Source code files
@@ -19,10 +19,13 @@ A new file module name `getMultipleCountries.js` is placed inside `/utils` folde
 
 ## Fix source code
 
-Line 08 - 11: Validate if the list of countries are provided as input. Then access the api https://corona.lmao.ninja/v2/countries/{countryName} and fetch the list of countries data.
+First, we validate the list of countries of the input to access the REST API and then an iteration is made to every country so its information can be shown later.
 
-This block of code will be executed when the command.
-Line number 20 - 32: The country data is iterated and formatted for data display. Then each country in the list is displayed as a separate row in table view
+The following lines of code are the most importants:
+
+LOC 08-11: Validate if the list of countries are provided as input, after that, access to the REST API https://corona.lmao.ninja/v2/countries/{countryName} and fetch the list of countries data.
+
+LOC 20-32: The country data is iterated and formatted for data display. Then, each country in the list is displayed as a separate row in the table view.
 
 ```node
 01: const axios = require('axios');
