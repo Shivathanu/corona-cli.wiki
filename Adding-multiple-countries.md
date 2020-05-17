@@ -1,6 +1,7 @@
 ## The issue
 
 The issue can be found at https://github.com/ahmadawais/corona-cli/issues/54.  
+  
 This feature is a value add to the application, since currently there is not an option to select multiple countries from the application.
 
 ## Requirements
