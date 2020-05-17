@@ -1,4 +1,3 @@
-
 ## What is Corona Cli for ?
 
 Track the Coronavirus disease (COVID-19) in the command line. Worldwide for all countries, for one country, and the US States. Fast response time (< 100ms).
