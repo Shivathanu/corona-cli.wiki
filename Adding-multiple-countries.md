@@ -29,12 +29,6 @@ LOC 08-11: Validate if the list of countries are provided as input, after that, 
 LOC 20-32: The country data is iterated and formatted for data display. Then, each country in the list is displayed as a separate row in the table view.
 
 ```node
-01: const axios = require('axios');
-02: const numberFormat = require('./numberFormat');
-03: const exitCountry = require('./exitCountry');
-04: const to = require('await-to-js').default;
-05: const handleError = require('cli-handle-error');
-06: 
 07: module.exports = async (spinner, table, states, countryName, options) => {
 08:     if (countryName && !states && !options.chart) {
 09:         const [err, response] = await to(
