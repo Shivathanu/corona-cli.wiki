@@ -1,6 +1,8 @@
-## The issue (feature)
+## The issue
 
-The issue can be found at https://github.com/ahmadawais/corona-cli/issues/103. This is a new feature which was ideated from one of the contributors and the owner requested this change to be made as a nice to have feature. Hence we implemented this option to create a csv file with the data which is currently visualized as charts and tables.
+This is a new feature which was ideated from one of the contributors, the owner described this functionality to be made as a nice to have feature. Hence, we implemented this option to create a csv file with the output data which is currently visualized as charts and tables.  
+
+The issue can be found at https://github.com/ahmadawais/corona-cli/issues/103.  
 
 ## Requirements
 
@@ -10,19 +12,27 @@ As a user, I want to be able to extract the output data to csv format after a sp
 
 ## Design of the fix
 
-This is an additional feature to create a csv file from the command line. It is now added along with the existing chart display feature, so when the user inputs the command to view the states in form of chart, the data is extracted to a csv file.
+The main fix is to create a csv file from the command line. It is now added along with the existing chart display feature, so when the user inputs the command to view the states in form of chart, the data is extracted to a csv file.
 
 
 ## Source code files
 
-Code changes made on the following files for this feature
-utils/getStates.js: the code for extracting state data for visualizing on the application
+Code changes were made on the file: `utils/getStates.js`  
+This file contains the code for extracting the data that is shown on the application.
 
 ## Fix source code
 
-The csv-writer package from npm library is installed in the project. The data is fetched from below api : https://corona.lmao.ninja/v2/states
+First, the csv-writer package from npm library was installed in the project. 
 
-The data fetched is then formatted to required format. Now the data is mapped to each column for csv generation. A path is also defined inside the project path named /output. The code changes are made in the line number visible below.
+The data is fetched from the following REST API: _https://corona.lmao.ninja/v2/states_
+
+Then, the data fetched is transformed to the required format. After that, the data is mapped to each column for csv generation and a path is also defined inside the project path named `/output`.   
+
+We can see the code changes made in the following lines of code:
+
+LOC 9: Installed package is imported inside the project  
+LOC 54 - 64: Data is mapped to required csv format  
+LOC 66: Write the records to csv file  
 
 ```node
 const createCsvWriter = require('csv-writer').createObjectCsvWriter;
@@ -57,14 +67,9 @@ allStates.map((oneState, count) => {
 66:         csvWriter.writeRecords(allStates);
 ``` 
 
-Line number 9: Installed package is imported inside the project  
-Line number 54 - 64: Data is mapped to required csv format  
-Line number 66: Write the records to csv file  
-
 <img width="614" alt="imgIss1" src="https://user-images.githubusercontent.com/5834201/82157928-6967d300-987c-11ea-822c-5bd7cdad473a.png">
-
 
 
 ## Submit the fix
 
-A pull request was submitted on the project’s Github and can be found at https://github.com/ahmadawais/corona-cli/pull/103. We have tested the feature in multiple platforms such as macOS and Windows.
+A pull request was submitted on the project’s GitHub and can be found at: _https://github.com/ahmadawais/corona-cli/pull/103_. We have tested the feature in multiple platforms such as macOS and Windows.
