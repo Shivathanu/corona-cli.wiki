@@ -8,6 +8,8 @@ As a user, I want to be able to extract the output data to csv format after a sp
 
 ![Activity Diagram](https://imgur.com/a/enGjVC0)
 
+![Activity Diagram](https://imgur.com/a/enGjVC0)
+
 ## Design of the fix
 
 This is an additional feature to create a csv file from the command line. It is now added along with the existing chart display feature, so when the user inputs the command to view the states in form of chart, the data is extracted to a csv file.
