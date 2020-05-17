@@ -16,7 +16,7 @@ The following activity diagram describe the bifurcation that now the command wil
 <img width="651" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159245-cc5d6800-9884-11ea-9e3d-dc091f3e89e6.png">
 
 ## Source code files
-A new file module name `getMultipleCountries.js` is placed inside `/utils` folder.  
+A new file module named `getMultipleCountries.js` is placed inside `/utils` folder.  
 
 ## Fix source code
 
