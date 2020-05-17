@@ -22,7 +22,7 @@ A new file module name `getMultipleCountries.js` is placed inside `/utils` folde
 
 First, we validate the list of countries of the input to access the REST API and then an iteration is made to every country so its information can be shown later.
 
-The following lines of code are the most importants:
+The following lines of code describe the fix:
 
 LOC 08-11: Validate if the list of countries are provided as input, after that, access to the REST API https://corona.lmao.ninja/v2/countries/{countryName} and fetch the list of countries data.
 
