@@ -73,7 +73,7 @@ Line number 20 - 32: The country data is iterated and formatted for data display
 
 ## Submit the fix
 A pull request was submitted on the project’s Github and can be found at:  
-https://github.com/ahmadawais/corona-cli/pull/104. 
+https://github.com/ahmadawais/corona-cli/pull/104.  
 We have tested the feature in multiple platforms such as macOS, Windows.
 
 Input command:    
