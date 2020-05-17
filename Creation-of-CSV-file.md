@@ -8,12 +8,12 @@ The issue can be found at https://github.com/ahmadawais/corona-cli/issues/103.
 
 As a user, I want to be able to extract the output data to csv format after a specific search that I performed.
 
-<img width="770" alt="imgActDiag" src="https://user-images.githubusercontent.com/5834201/82152903-47f6ef00-985c-11ea-9479-624d96618c38.png">
-
 ## Design of the fix
 
 The main fix is to create a csv file from the command line. It is now added along with the existing chart display feature, so when the user inputs the command to view the states in form of chart, the data is extracted to a csv file.
 
+
+<img width="770" alt="imgActDiag" src="https://user-images.githubusercontent.com/5834201/82152903-47f6ef00-985c-11ea-9479-624d96618c38.png">
 
 ## Source code files
 
