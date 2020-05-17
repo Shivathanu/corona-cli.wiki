@@ -22,9 +22,7 @@ This file contains the code for extracting the data that is shown on the applica
 
 ## Fix source code
 
-First, the csv-writer package from npm library was installed in the project. 
-
-The data is fetched from the following REST API: https://corona.lmao.ninja/v2/states
+First, the csv-writer package from npm library was installed in the project. The data is fetched from the following REST API: https://corona.lmao.ninja/v2/states
 
 Then, the data fetched is transformed to the required format. After that, the data is mapped to each column for csv generation and a path is also defined inside the project path named `/output`.   
 
@@ -36,21 +34,10 @@ LOC 66: Write the records to csv file
 
 ```node
 9: const createCsvWriter = require('csv-writer').createObjectCsvWriter;
-const [err, response] = await to(
+10: const [err, response] = await to(
  axios.get(`https://corona.lmao.ninja/v2/states`)
 );
  
-allStates.map((oneState, count) => {
-  output.push([
-    count + 1,
-    oneState.state,
-    format(oneState.cases),
-    format(oneState.todayCases),
-    format(oneState.deaths),
-    format(oneState.todayDeaths),
-    format(oneState.active)
-  ]);
-});
  
 54:         const csvWriter = createCsvWriter({
 55:             path: 'output/chart.csv',
@@ -67,7 +54,7 @@ allStates.map((oneState, count) => {
 66:         csvWriter.writeRecords(allStates);
 ``` 
 
-**Pull request code**
+**Pull request capture**
 <img width="614" alt="imgIss1" src="https://user-images.githubusercontent.com/5834201/82157928-6967d300-987c-11ea-822c-5bd7cdad473a.png">
 
 
