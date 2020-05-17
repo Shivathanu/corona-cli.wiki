@@ -7,6 +7,7 @@ The issue can be found at https://github.com/ahmadawais/corona-cli/issues/103. T
 As a user, I want to be able to extract the output data to csv format after a specific search that I performed.
 
 ![img](https://imgur.com/nLQnija)
+<img width="770" alt="imgActDiag" src="https://user-images.githubusercontent.com/5834201/82152903-47f6ef00-985c-11ea-9479-624d96618c38.png">
 
 ## Design of the fix
 
