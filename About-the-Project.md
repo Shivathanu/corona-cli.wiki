@@ -1,14 +1,25 @@
 ## What is corona-cli for?
-Track the Coronavirus disease (COVID-19) using the command line. Worldwide for all countries, for one country, and even for the states of USA. 
+Track the Coronavirus disease (COVID-19) via command-line interface.
+
+-Get worldwide Coronavirus disease (COVID-19) reporting
+-Active daily reporting of your country's COVID-19 statistics
+-Get US States data for Coronavirus disease reports across the US
+-Data: Country, Cases, Deaths, Recovered, Active, Critical, Per Million
+-Charts: Plot statistics in the form of line charts both regular and logarithmic
+-Sort: cases, cases-today, deaths, deaths-today, recovered, active, critical, per-million
+
 
 ## How alive is the project?
 This project has been active since 21 January 2020 when the novel coronavirus strain reached Europe and USA.
+
+<img width="770" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82162776-edcb4d80-989e-11ea-9d06-f9e20c205fee.png">
+
 
 ## How important is it?
 The coronavirus pandemic has infected more than 4 billion people worldwide. Having the cases tracked is of major importance so it can be decided the population safety and measures to be taken according to the latest number of infected persons. 
 
 ## What is it good for? 
-It gives you the possibility of having a cli tool to track covid cases worldwide. It has a fast response time (< 100ms).
+It gives you the possibility of having a cli tool to track covid cases worldwide. It has a fast response time (< 100ms) and can plot statistics charts to allow a better visualization of the propagation of the disease. 
 
 ## What are the technologies involved?
 This project is built on Node,js.
