@@ -1,12 +1,14 @@
 ## What is corona-cli for?
 Track the Coronavirus disease (COVID-19) via command-line interface.
 
--Get worldwide Coronavirus disease (COVID-19) reporting
--Active daily reporting of your country's COVID-19 statistics
--Get US States data for Coronavirus disease reports across the US
--Data: Country, Cases, Deaths, Recovered, Active, Critical, Per Million
--Charts: Plot statistics in the form of line charts both regular and logarithmic
--Sort: cases, cases-today, deaths, deaths-today, recovered, active, critical, per-million
+
+    🚀 Get worldwide Coronavirus disease (COVID-19) reporting
+    🤯 Active daily reporting of your country's COVID-19 statistics
+    🇺🇸 Get US States data for Coronavirus disease reports across the US
+    🗃️ Data: Country, Cases, Deaths, Recovered, Active, Critical, Per Million
+    📈 Charts: Plot statistics in the form of line charts both regular and logarithmic
+    📟 Sort: cases, cases-today, deaths, deaths-today, recovered, active, critical, per-million
+
 
 
 ## How alive is the project?
