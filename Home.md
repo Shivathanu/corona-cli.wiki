@@ -176,9 +176,8 @@ LOC 20-32: The country data is iterated and formatted for data display. Then, ea
 ```
 
 **Pull request**    
-<img width="992" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159328-455cbf80-9885-11ea-9542-0110609bd0bb.png">
-
-<img width="663" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159295-1fcfb600-9885-11ea-9cc0-af4cb9fa42b1.png">
+<img width="1001" alt="issue2.1" src="https://user-images.githubusercontent.com/5834201/83343113-2da62200-a2ee-11ea-818e-daf9c9048888.png">
+<img width="662" alt="issue2.2" src="https://user-images.githubusercontent.com/5834201/83343114-2ed74f00-a2ee-11ea-84af-4f5128e55fc3.png">
 
 **Submit the fix**  
 A pull request was submitted on the project’s Github and can be found at:  
@@ -190,7 +189,7 @@ Input command:
 `node index.js portugal,india,ecuador`
 
 Output result:  
-<img width="641" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159234-b8b20180-9884-11ea-8c7b-699a1dd94aab.png">
+<img width="641" src="https://user-images.githubusercontent.com/5834201/82159234-b8b20180-9884-11ea-8c7b-699a1dd94aab.png">
 
 ## Project Maintainability Status
 ### Criticality of the Issues
@@ -218,10 +217,11 @@ Time/Effort required: 1 Developer/3 days
 
 This is a feature which was also proposed by one of the contributors, but this is a new implementation which provides much value addition to the project. The current features only allow to view all the corona affected countries along with the statistics. This implementation provides users with the ability to view selected countries' data. For example, if the user is interested in viewing a particular list of countries, he can provide that list as input to the command and get the desired output. 
 
-In order to implement this new feature, we spent our initial effort to understand the current implementation for selecting all the countries, since this feature is similar to the present. The API used for this feature was not clearly documented which took us time. On the first day, we were also formulating the flow for this feature. The second day, we started work on the implementation part. Since during this phase we already had the required details, it was easier for us. After code completion, we made regression testing of the functionality, in order to ensure the code addition did not break the current functionality. Once we felt confident about the implementation, we raised the pull request during the third day. This pull request received comments regarding the opportunity to refactor the code, and we also felt the option for improvement in particular sections of the code. We addressed the developers comments and provided a separate commit as shown in the below screenshot. However, this feature is also yet to be merged.
+In order to implement this new feature, we spent our initial effort to understand the current implementation for selecting all the countries, since this feature is similar to the present. The API used for this feature was not clearly documented which took us time. On the first day, we were also formulating the flow for this feature. The second day, we started work on the implementation part. Since during this phase we already had the required details, it was easier for us. After code completion, we made regression testing of the functionality, in order to ensure the code addition did not break the current functionality. Once we felt confident about the implementation, we raised the pull request during the third day. This pull request received comments regarding the opportunity to refactor the code, and we also felt the option for improvement in particular sections of the code. We addressed the developers comments and provided a separate commit as shown in the below screenshot. 
 
 <img width="659" alt="Addmultiplecountries" src="https://user-images.githubusercontent.com/5834201/83342855-f9c9fd00-a2eb-11ea-8266-ef8256d1d913.png">
 
+However, this feature is also yet to be merged.
 <img width="799" alt="issue2status" src="https://user-images.githubusercontent.com/5834201/83343014-511c9d00-a2ed-11ea-939b-a92b7b66ffc9.png">
 
 ### Quality of artifacts
