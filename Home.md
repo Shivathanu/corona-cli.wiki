@@ -95,8 +95,8 @@ LOC 66: Write the records to csv file
 66:         csvWriter.writeRecords(allStates);
 ``` 
 
-**Pull request**  
-<img width="614" alt="imgIss1" src="https://user-images.githubusercontent.com/5834201/82157928-6967d300-987c-11ea-822c-5bd7cdad473a.png">
+**Commited files**  
+<img width="793" alt="issue1" src="https://user-images.githubusercontent.com/5834201/83343174-c9d02900-a2ee-11ea-8d90-43ebcea1bb3b.png">
 
 
 **Submit the fix**   
@@ -175,7 +175,7 @@ LOC 20-32: The country data is iterated and formatted for data display. Then, ea
 
 ```
 
-**Pull request**    
+**Commited files**    
 <img width="1001" alt="issue2.1" src="https://user-images.githubusercontent.com/5834201/83343113-2da62200-a2ee-11ea-818e-daf9c9048888.png">
 <img width="662" alt="issue2.2" src="https://user-images.githubusercontent.com/5834201/83343114-2ed74f00-a2ee-11ea-84af-4f5128e55fc3.png">
 
