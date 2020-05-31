@@ -209,6 +209,9 @@ This issue is a nice to have feature proposed by one of the contributors, the ma
 
 The implementation was easier for us, since the data required for CSV file generation was already available in that functionality. We needed to integrate the data to the CSV module and we also added a folder to write files. While the solution was quicker, considering the difficult level of the issue, we made sure that this addition did not break the existing functionality. This feature is yet to be merged and also we did not get any comments regarding this issue.
 
+<img width="787" alt="issue1status" src="https://user-images.githubusercontent.com/5834201/83342999-2894a300-a2ed-11ea-9788-a85598f7c85c.png">
+
+
 **Issue 2: Adding mutiple countries**  
 
 Time/Effort required: 1 Developer/3 days
@@ -219,6 +222,7 @@ In order to implement this new feature, we spent our initial effort to understan
 
 <img width="659" alt="Addmultiplecountries" src="https://user-images.githubusercontent.com/5834201/83342855-f9c9fd00-a2eb-11ea-8266-ef8256d1d913.png">
 
+<img width="799" alt="issue2status" src="https://user-images.githubusercontent.com/5834201/83343014-511c9d00-a2ed-11ea-939b-a92b7b66ffc9.png">
 
 ### Quality of artifacts
 
