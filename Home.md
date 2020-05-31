@@ -217,6 +217,8 @@ This is a feature which was also proposed by one of the contributors, but this i
 
 In order to implement this new feature, we spent our initial effort to understand the current implementation for selecting all the countries, since this feature is similar to the present. The API used for this feature was not clearly documented which took us time. On the first day, we were also formulating the flow for this feature. The second day, we started work on the implementation part. Since during this phase we already had the required details, it was easier for us. After code completion, we made regression testing of the functionality, in order to ensure the code addition did not break the current functionality. Once we felt confident about the implementation, we raised the pull request during the third day. This pull request received comments regarding the opportunity to refactor the code, and we also felt the option for improvement in particular sections of the code. We addressed the developers comments and provided a separate commit as shown in the below screenshot. However, this feature is also yet to be merged.
 
+<img width="659" alt="Addmultiplecountries" src="https://user-images.githubusercontent.com/5834201/83342855-f9c9fd00-a2eb-11ea-8266-ef8256d1d913.png">
+
 
 ### Quality of artifacts
 
@@ -240,19 +242,19 @@ The documentation is very good, you can find everything explained regarding:
 
 **Source code - 4**  
 
-The learning was great, since the project had the latest coding standards used by Node.js community. Project was developed using Javascript best practices and it helped increase our knowledge. Another comment to mention is the control flow used by the author of this project, the code is developed considering the modularity in mind.
-Hence it made life easier for us in understanding the functionality. The documentation was extensive as mentioned earlier, and also the steps to reproduce a particular feature was explained using gif format, hence it was quick to understand. We also would like to provide special mentions to the work done by the authors in developing the project.
+The learning was great since the project had the latest coding standards used by Node.js community. Project was developed using JavaScript best practices and it helped increase our knowledge. The control flow used by the author of this project was also remarkable, the code is developed considering modularity. Hence, it made easier for us understanding the functionality. 
+The documentation was extensive as mentioned earlier, and also the steps to reproduce a particular feature was explained using gif format, it was quick to understand. We also would like to provide special mentions to the work done by the authors in developing the project.
 * Storage space consumed by the project
 * Intuitive graphical display in spite being a command-line application
 * Code separation of concerns
 * Documentation
-* Author's contribution to the javascript community
+* Author's contribution to the JavaScript community
 * Contributor's participation in addressing peer works.
 
 **Community support - 3**  
 
-The community was small, but had good support from the contributors. The project has most of the features documented with demonstrations in video that help to understand what is being done and the future that is following. You can see that it is an active project with peer contributor support and we have received comments on the pull request.  
+The community was small, but had good support from the contributors. The project has most of the features documented with demonstrations in video that help to understand what is being done and the what should be done in the future. You can see that it is an active project with peer contributor support and that we have received comments on the pull request.  
  
 The creator of the project responds to some of the issues in the comments, new features requests that are suggested and delivers a solution or opinion on how they should be solved.
-The downsize we have watched is the lack of activity seen in the project, due to the low number of users and developers working on the same. Seen that this project is in an initial phase, there is a space to grow and even use the client for other purposes in the future.
+One downsize that could be mentioned is the lack of activity seen in the project, due to the low number of users and developers working on the same. However, this project is in an initial phase, there is a space to grow and even use the core for other purposes in the future.
 
