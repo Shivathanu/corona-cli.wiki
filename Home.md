@@ -200,13 +200,13 @@ Output result:
 <img width="641" src="https://user-images.githubusercontent.com/5834201/82159234-b8b20180-9884-11ea-8c7b-699a1dd94aab.png">
 
 ## Project Maintainability Status
-### Criticality of the Issues
+### Criticality of the issues
 
 The issues resolved are nice to have features. We chose them because they add more value to the project and add more flexibility to the current functionality. Code modularity is maintained hence it was easier to add a specific functionality to setup the project and to run it locally, since the project does not include heavier packages/modules.
 
 Since the project is a command line application it was easier to debug the flow of the application and understand it. It also  provides an intuitive graphical display view in the cli. The output types (chart/table view) are configured in a separate file and the command inputs provides determine the output. This application is based on real time corona statistics data feed from external APIs. The accuracy of the information is based on the API output information. The documentation provided in the source wiki page was extensive and informative.
 
-### Roadmap for solving Issues
+### Roadmap for solving issues
 
 **Issue 1 : Creation of CSV files**   
 
@@ -233,6 +233,8 @@ However, this feature is also yet to be merged.
 <img width="799" alt="issue2status" src="https://user-images.githubusercontent.com/5834201/83343014-511c9d00-a2ed-11ea-939b-a92b7b66ffc9.png">
 
 ### Quality of artifacts
+
+Knowledge artifacts were qualified following the Likert-scale which consists in assess an artifact from 1 to 5, being 5 the best value.
 
 **Documentation - 5**  
 
