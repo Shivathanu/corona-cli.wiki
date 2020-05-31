@@ -1,4 +1,4 @@
-# Mainteinance of corona-cli
+# corona-cli (Maintenance and evolution)
 
 [1. About the Project](https://github.com/Shivathanu/corona-cli/wiki#about-the-project)  
 [2. About the Issues](https://github.com/Shivathanu/corona-cli/wiki#about-the-issues)  
