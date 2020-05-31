@@ -149,41 +149,44 @@ First, we validate the list of countries of the input to access the REST API and
 
 The following lines of code describe the fix:
 
-LOC 08-11: Validate if the list of countries are provided as input, after that, access to the REST API https://corona.lmao.ninja/v2/countries/{countryName} and fetch the list of countries data.
+LOC 08-11: Validate if the list of countries are provided as input, after that, access to the REST API https://corona.lmao.ninja/v2/countries/{countryList} and fetch the list of countries data.
 
 LOC 20-32: The country data is iterated and formatted for data display. Then, each country in the list is displayed as a separate row in the table view.
 
 ```node
-07: module.exports = async (spinner, table, states, countryName, options) => {
-08:     if (countryName && !states && !options.chart) {
-09:         const [err, response] = await to(
-10:             axios.get(`https://corona.lmao.ninja/v2/countries/${countryName}`)
-11:         );
-12:         exitCountry(err, spinner, countryName);
-13:         err && spinner.stopAndPersist();
-14:         handleError(`API is down, try again later.`, err, false);
-15:         const thisCountry = response.data;
+07: module.exports = async (spinner, table, states, countryList, options) => {
+08: 	if (countryList && !states && !options.chart) {
+09: 		const [err, response] = await to(
+10: 			axios.get(`https://corona.lmao.ninja/v2/countries/${countryList}`)
+11: 		);
+12: 		exitCountry(err, spinner, countryList);
+13: 		err && spinner.stopAndPersist();
+14: 		handleError(`API is down, try again later.`, err, false);
+15: 		const countries = response.data;
 16: 
-17:         // Format.
-18:         const format = numberFormat(options.json);
+17: 		// Format.
+18: 		const format = numberFormat(options.json);
 19: 
-20:         thisCountry.map(data => table.push([
-21:             `—`,
-22:             data.country,
-23:             format(data.cases),
-24:             format(data.todayCases),
-25:             format(data.deaths),
-26:             format(data.todayDeaths),
-27:             format(data.recovered),
-28:             format(data.active),
-29:             format(data.critical),
-30:             format(data.casesPerOneMillion)
-31:         ]));
-32:         spinner.stopAndPersist();
-33:         console.log(table.toString());
-34:     }
-35: };
-36: 
+20: 		if (Array.isArray(countries)) {
+21: 			countries.map(data => table.push([
+22: 				`—`,
+23: 				data.country,
+24: 				format(data.cases),
+25: 				format(data.todayCases),
+26: 				format(data.deaths),
+27: 				format(data.todayDeaths),
+28: 				format(data.recovered),
+29: 				format(data.active),
+30: 				format(data.critical),
+31: 				format(data.casesPerOneMillion)
+32: 			]));
+33: 		}
+34: 
+35: 		spinner.stopAndPersist();
+36: 		console.log(table.toString());
+37: 	}
+38: };
+39: 
 
 ```
 
