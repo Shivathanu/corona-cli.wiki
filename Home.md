@@ -1,10 +1,10 @@
 # corona-cli
 
-1.[About the Project](https://github.com/Shivathanu/corona-cli/wiki#about-the-project)  
-2.[About the Issues](https://github.com/Shivathanu/corona-cli/wiki#about-the-issues)  
-2.1[Issue #1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#creation-of-CSV-files)  
-2.2[Issue #2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#adding-multiple-countries)  
-3.[Project Maintainability Status]  
+[1. About the Project](https://github.com/Shivathanu/corona-cli/wiki#about-the-project)  
+[2. About the Issues](https://github.com/Shivathanu/corona-cli/wiki#about-the-issues)  
+[2.1. Issue #1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#creation-of-CSV-files)  
+[2.2. Issue #2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#adding-multiple-countries)  
+[3. Project Maintainability Status]  
 
 ## About the project
 ### What is corona-cli for?
