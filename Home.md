@@ -2,7 +2,7 @@
 
 [1. About the project](https://github.com/Shivathanu/corona-cli/wiki#about-the-project)  
 [2. About the issues](https://github.com/Shivathanu/corona-cli/wiki#about-the-issues)  
-[2.1. Candidated issues](https://github.com/Shivathanu/corona-cli/wiki#candidated-issues)  
+[2.1. Candidate issues](https://github.com/Shivathanu/corona-cli/wiki#candidated-issues)  
 [2.2. Issue 1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#issue-1-creation-of-CSV-files)  
 [2.3. Issue 2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#issue-2-adding-multiple-countries)  
 [3. Project Maintainability Status](https://github.com/Shivathanu/corona-cli/wiki#project-maintainability-status)   
@@ -40,10 +40,15 @@ The number of open issues currently is 21.
 
 ## About the issues
 
-### Candidated issues
+### Candidate issues
 
-The list of candidated issues included:
+The list of candidate issues included:
 
+* Provide a new option --date -d ddmmyy to the command line that gives the results for the given date: [#33](https://github.com/ahmadawais/corona-cli/issues/33)
+* Add additional option in chart option to display the bar chart: [87](https://github.com/ahmadawais/corona-cli/issues/87)
+* Fetch information by continent and display output [99](https://github.com/ahmadawais/corona-cli/issues/99)
+* Create csv files along with the chart display to provide effective visualisation [98](https://github.com/ahmadawais/corona-cli/issues/98)
+* Fetch multiple countries data for the input command and display them in the selected output format [54](https://github.com/ahmadawais/corona-cli/issues/54)
 
 
 ### Issue 1: Creation of CSV Files  
@@ -258,7 +263,7 @@ The documentation is very good, you can find everything explained regarding:
 
 The learning was great since the project had the latest coding standards used by Node.js community. Project was developed using JavaScript best practices and it helped increase our knowledge. The control flow used by the author of this project was also remarkable, the code is developed considering modularity. Hence, it made easier for us understanding the functionality. 
 The documentation was extensive as mentioned earlier, and also the steps to reproduce a particular feature was explained using gif format, it was quick to understand. We also would like to provide special mentions to the work done by the authors in developing the project.
-* Storage space consumed by the project
+* Minimum Storage space consumed by the project
 * Intuitive graphical display in spite being a command-line application
 * Code separation of concerns
 * Documentation
