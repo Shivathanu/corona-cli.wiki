@@ -38,7 +38,7 @@ The project is in the maintenance/evolution phase with new functionalities being
 The number of open issues currently is 21. 
 
 ## About the issues
-###Creation of CSV Files
+### Creation of CSV Files
 ## The issue
 
 This is a new feature which was ideated from one of the contributors, the owner described this functionality to be made as a nice to have feature. Hence, we implemented this option to create a csv file with the output data which is currently visualized as charts and tables.  
