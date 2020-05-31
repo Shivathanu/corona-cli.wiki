@@ -4,7 +4,7 @@
 [2. About the Issues](https://github.com/Shivathanu/corona-cli/wiki#about-the-issues)  
 [2.1. Issue #1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#creation-of-CSV-files)  
 [2.2. Issue #2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#adding-multiple-countries)  
-[3. Project Maintainability Status]  
+[3. Project Maintainability Status](https://github.com/Shivathanu/corona-cli/wiki#project-maintainability-status)   
 
 ## About the project
 ### What is corona-cli for?
@@ -192,6 +192,7 @@ Input command:
 Output result:  
 <img width="641" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159234-b8b20180-9884-11ea-8c7b-699a1dd94aab.png">
 
+## Project Maintainability Status
 **Criticality of the Issues**
 
 The issues resolved are nice to have features. We chose them because they add more value to the project and add more flexibility to the current functionality. Code modularity is maintained hence it was easier to add a specific functionality to setup the project and to run it locally, since the project does not include heavier packages/modules.
