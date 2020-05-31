@@ -2,8 +2,9 @@
 
 [1. About the Project](https://github.com/Shivathanu/corona-cli/wiki#about-the-project)  
 [2. About the Issues](https://github.com/Shivathanu/corona-cli/wiki#about-the-issues)  
-[2.1. Issue 1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#issue-1-creation-of-CSV-files)  
-[2.2. Issue 2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#issue-2-adding-multiple-countries)  
+[2.1. Candidated issues](https://github.com/Shivathanu/corona-cli/wiki#candidated-issues)  
+[2.2. Issue 1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#issue-1-creation-of-CSV-files)  
+[2.3. Issue 2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#issue-2-adding-multiple-countries)  
 [3. Project Maintainability Status](https://github.com/Shivathanu/corona-cli/wiki#project-maintainability-status)   
 
 ## About the project
@@ -38,6 +39,13 @@ The project is in the maintenance/evolution phase with new functionalities being
 The number of open issues currently is 21. 
 
 ## About the issues
+
+### Candidated Issues
+
+The list of candidated issues included:
+
+
+
 ### Issue 1: Creation of CSV Files  
 **The issue**  
 
