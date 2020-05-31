@@ -44,10 +44,10 @@ The number of open issues currently is 21.
 
 The list of candidate issues included:
 
-* [#98](https://github.com/ahmadawais/corona-cli/issues/98): Create csv files along with the chart display to provide effective visualisation.
+* [#98](https://github.com/ahmadawais/corona-cli/issues/98): Create CSV files along with the chart display to provide effective visualisation.
 * [#54](https://github.com/ahmadawais/corona-cli/issues/54): Fetch multiple countries data for the input command and display them in the selected output format.
-* [#33](https://github.com/ahmadawais/corona-cli/issues/33): Provide a new option --date -d ddmmyy to the command line that gives the results for the given date.
-* [#87](https://github.com/ahmadawais/corona-cli/issues/87): Add additional option in chart option to display the bar chart.
+* [#33](https://github.com/ahmadawais/corona-cli/issues/33): Provide a new option `--date -d ddmmyy` to the command line that gives the results for the given date.
+* [#87](https://github.com/ahmadawais/corona-cli/issues/87): Add an in chart option to display the bar chart.
 * [#99](https://github.com/ahmadawais/corona-cli/issues/99): Fetch information by continent and display output.
 
 ### Issue 1: Creation of CSV Files  
