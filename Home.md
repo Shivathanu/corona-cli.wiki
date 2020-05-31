@@ -2,7 +2,7 @@
 
 [1. About the project](https://github.com/Shivathanu/corona-cli/wiki#about-the-project)  
 [2. About the issues](https://github.com/Shivathanu/corona-cli/wiki#about-the-issues)  
-[2.1. Candidate issues](https://github.com/Shivathanu/corona-cli/wiki#candidated-issues)  
+[2.1. Candidate issues](https://github.com/Shivathanu/corona-cli/wiki#candidate-issues)  
 [2.2. Issue 1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#issue-1-creation-of-CSV-files)  
 [2.3. Issue 2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#issue-2-adding-multiple-countries)  
 [3. Project Maintainability Status](https://github.com/Shivathanu/corona-cli/wiki#project-maintainability-status)   
@@ -44,12 +44,11 @@ The number of open issues currently is 21.
 
 The list of candidate issues included:
 
-* Create csv files along with the chart display to provide effective visualisation [98](https://github.com/ahmadawais/corona-cli/issues/98)
-* Fetch multiple countries data for the input command and display them in the selected output format [54](https://github.com/ahmadawais/corona-cli/issues/54)
-* Provide a new option --date -d ddmmyy to the command line that gives the results for the given date: [[#33]](https://github.com/ahmadawais/corona-cli/issues/33)
-* Add additional option in chart option to display the bar chart: [87](https://github.com/ahmadawais/corona-cli/issues/87)
-* Fetch information by continent and display output [99](https://github.com/ahmadawais/corona-cli/issues/99)
-
+* [[#98]](https://github.com/ahmadawais/corona-cli/issues/98) Create csv files along with the chart display to provide effective visualisation.
+* [[#54]] (https://github.com/ahmadawais/corona-cli/issues/54) Fetch multiple countries data for the input command and display them in the selected output format.
+* [[#33]] (https://github.com/ahmadawais/corona-cli/issues/33) Provide a new option --date -d ddmmyy to the command line that gives the results for the given date.
+* [[#87]] (https://github.com/ahmadawais/corona-cli/issues/87) Add additional option in chart option to display the bar chart.
+* [[#99]] (https://github.com/ahmadawais/corona-cli/issues/99) Fetch information by continent and display output.
 
 ### Issue 1: Creation of CSV Files  
 **The issue**  
