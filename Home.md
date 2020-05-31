@@ -29,7 +29,7 @@ The coronavirus pandemic has infected more than 4 billion people worldwide. Havi
 It gives you the possibility of having a cli tool to track covid cases worldwide. It has a fast response time (< 100ms) and can plot statistics charts to allow a better visualization of the propagation of the disease. 
 
 ### What are the technologies involved?
-This project is built on Node,js.
+This project is built on Node.js.
 
 ### Is the project in a development phase or maintenance/evolution phase?
 The project is in the maintenance/evolution phase with new functionalities being added and others adapted to pretended functionalities.
@@ -38,30 +38,30 @@ The project is in the maintenance/evolution phase with new functionalities being
 The number of open issues currently is 21. 
 
 ## About the issues
-### Creation of CSV Files
-## The issue
+### Creation of CSV Files  
+**The issue**  
 
 This is a new feature which was ideated from one of the contributors, the owner described this functionality to be made as a nice to have feature. Hence, we implemented this option to create a csv file with the output data which is currently visualized as charts and tables.  
 
 The issue can be found at https://github.com/ahmadawais/corona-cli/issues/103.  
 
-## Requirements
+**Requirements**  
 
 As a user, I want to be able to extract the output data to csv format after a specific search that I performed.
 
-## Design of the fix
+**Design of the fix**  
 
 The main fix is to create a csv file from the command line. It is now added along with the existing chart display feature, so when the user inputs the command to view the states in form of chart, the data is extracted to a csv file.
 
 The following activity diagram explains how the fix was conceived.
 <img width="770" alt="imgActDiag" src="https://user-images.githubusercontent.com/5834201/82152903-47f6ef00-985c-11ea-9479-624d96618c38.png"> 
 
-## Source code files
+**Source code files**  
 
 Code changes were made on the file: `utils/getStates.js`  
 This file contains the code for extracting the data that is shown on the application.
 
-## Fix source code
+**Fix source code**  
 
 First, the csv-writer package from npm library was installed in the project. The data is fetched from the following REST API: https://corona.lmao.ninja/v2/states
 
@@ -95,43 +95,43 @@ LOC 66: Write the records to csv file
 66:         csvWriter.writeRecords(allStates);
 ``` 
 
-**Pull request capture**
+**Pull request**  
 <img width="614" alt="imgIss1" src="https://user-images.githubusercontent.com/5834201/82157928-6967d300-987c-11ea-822c-5bd7cdad473a.png">
 
 
-## Submit the fix
+**Submit the fix**   
 
 A pull request was submitted on the project’s GitHub and can be found at:  
 https://github.com/ahmadawais/corona-cli/pull/103.  
 
 We have tested the feature in multiple platforms such as macOS and Windows.
 
-**Example of CSV file generated:**  
+**Example of CSV file generated**  
 
 <img width="413" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82162116-f40afb00-9899-11ea-9e9f-207910875446.png">
 
 ### Adding multiple countries
-## The issue
+**The issue**  
 
 The issue can be found at https://github.com/ahmadawais/corona-cli/issues/54.  
   
 This feature is a value add to the application, since currently there is not an option to select multiple countries from the application.
 
-## Requirements
+**Requirements**  
 
 As a user, I want to add multiple countries to the input so taht I can visualize the data of coronavirus affected cases for several countries.
 
-## Design of the fix
+**Design of the fix**  
 
 This is a feature addition to already existing country selection. So when the user inputs the command to view a list of countries, he gets the selected countries data in the chart/table view. 
 
 The following activity diagram describe the bifurcation that now the command will have, adding the possibility of showing one or more countries.
 <img width="651" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159245-cc5d6800-9884-11ea-9e3d-dc091f3e89e6.png">
 
-## Source code files
+**Source code files**  
 A new file module named `getMultipleCountries.js` is placed inside `/utils` folder.  
 
-## Fix source code
+**Fix source code**   
 
 First, we validate the list of countries of the input to access the REST API and then an iteration is made to every country so its information can be shown later.
 
@@ -175,18 +175,17 @@ LOC 20-32: The country data is iterated and formatted for data display. Then, ea
 
 ```
 
-**Pull request capture**
+**Pull request**    
 <img width="992" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159328-455cbf80-9885-11ea-9542-0110609bd0bb.png">
 
 <img width="663" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82159295-1fcfb600-9885-11ea-9cc0-af4cb9fa42b1.png">
 
-
-## Submit the fix
+**Submit the fix**  
 A pull request was submitted on the project’s Github and can be found at:  
 https://github.com/ahmadawais/corona-cli/pull/104.  
 We have tested the feature in multiple platforms such as macOS, Windows.
 
-**Example of use:**  
+**Example of multiple countries command**  
 Input command:    
 `node index.js portugal,india,ecuador`
 
