@@ -2,8 +2,8 @@
 
 [1. About the Project](https://github.com/Shivathanu/corona-cli/wiki#about-the-project)  
 [2. About the Issues](https://github.com/Shivathanu/corona-cli/wiki#about-the-issues)  
-[2.1. Issue #1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#creation-of-CSV-files)  
-[2.2. Issue #2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#adding-multiple-countries)  
+[2.1. Issue 1: Creation of CSV Files](https://github.com/Shivathanu/corona-cli/wiki#creation-of-CSV-files)  
+[2.2. Issue 2: Adding Multiple Countries](https://github.com/Shivathanu/corona-cli/wiki#adding-multiple-countries)  
 [3. Project Maintainability Status](https://github.com/Shivathanu/corona-cli/wiki#project-maintainability-status)   
 
 ## About the project
@@ -38,7 +38,7 @@ The project is in the maintenance/evolution phase with new functionalities being
 The number of open issues currently is 21. 
 
 ## About the issues
-### Creation of CSV Files  
+### Issue 1: Creation of CSV Files  
 **The issue**  
 
 This is a new feature which was ideated from one of the contributors, the owner described this functionality to be made as a nice to have feature. Hence, we implemented this option to create a csv file with the output data which is currently visualized as charts and tables.  
@@ -110,7 +110,7 @@ We have tested the feature in multiple platforms such as macOS and Windows.
 
 <img width="413" alt="imagen" src="https://user-images.githubusercontent.com/5834201/82162116-f40afb00-9899-11ea-9e9f-207910875446.png">
 
-### Adding multiple countries
+### Issue 2: Adding multiple countries
 **The issue**  
 
 The issue can be found at https://github.com/ahmadawais/corona-cli/issues/54.  
