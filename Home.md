@@ -209,9 +209,9 @@ Output result:
 ## Project Maintainability Status
 ### Criticality of the issues
 
-The issues resolved are nice to have features. We chose them because they add more value to the project and add more flexibility to the current functionality. Code modularity is maintained hence it was easier to add a specific functionality to setup the project and to run it locally, since the project does not include heavier packages/modules.
+The issues resolved are nice to have features. We chose them because they add more value to the project and add more flexibility to the current functionality. Code modularity is maintained hence it is easy to add a specific functionality to setup the project and to run it locally, since the project does not include heavier packages/modules.
 
-Since the project is a command line application it was easier to debug the flow of the application and understand it. It also  provides an intuitive graphical display view in the cli. The output types (chart/table view) are configured in a separate file and the command inputs provides determine the output. This application is based on real time corona statistics data feed from external APIs. The accuracy of the information is based on the API output information. The documentation provided in the source wiki page was extensive and informative.
+As the project is a command line application, it was easier to debug the flow of the application and understand it. It also  provides an intuitive graphical display view in the cli. The output types (chart/table view) are configured in a separate file and the command inputs provides determined output. This application is based on real time corona statistics data feed from external APIs, the accuracy of the information is based on the API output information. Another aspect to highlight is that the documentation provided in the source wiki page was extensive and informative.
 
 ### Roadmap for solving issues
 
@@ -274,7 +274,7 @@ The documentation was extensive as mentioned earlier, and also the steps to repr
 
 **Community support - 3**  
 
-The community was small, but had good support from the contributors. The project has most of the features documented with demonstrations in video that help to understand what is being done and the what should be done in the future. You can see that it is an active project with peer contributor support and that we have received comments on the pull request.  
+The community was small, but had good support from the contributors. The project has most of the features documented with demonstrations in video, which help to understand what is being done and what should have been done in the future. It can be seen that it is an active project with peer contributor support and that we have received comments on the pull request.  
  
 The creator of the project responds to some of the issues in the comments, new features requests that are suggested and delivers a solution or opinion on how they should be solved.
 One downsize that could be mentioned is the lack of activity seen in the project, due to the low number of users and developers working on the same. However, this project is in an initial phase, there is a space to grow and even use the core for other purposes in the future.
